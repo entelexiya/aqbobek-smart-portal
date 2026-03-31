@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+ortools
+scikit-learn
+numpy
+supabase
+google-genai
+python-dotenv
